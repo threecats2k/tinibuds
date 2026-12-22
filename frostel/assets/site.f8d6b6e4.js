@@ -159,3 +159,4 @@ $$('[data-icon]', icons).forEach((i) => i.classList.toggle('is-on', i.dataset.ic
 $('#hue').disabled = true;
 $('#hue').addEventListener('input', (e) => icons.style.setProperty('--hue', `${e.target.value - 265}deg`));
 }
+if (!navigator.connection?.saveData) addEventListener('scroll', () => $$('img[loading=lazy]').forEach((i) => { i.loading = 'eager'; }), { once: true, passive: true });
