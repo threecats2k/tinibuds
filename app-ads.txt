@@ -3559,3 +3559,6 @@ smaato.com, 1100060686, RESELLER, 07bcf65f187117b4
 inmobi.com, 17bedf690c514e6bb5ec0d3049f82641, DIRECT, 83e75a7ae333ca9d
 triplelift.com, 14851, RESELLER, 6c33edb13117fd86
 nativo.com, 2462, RESELLER, 59521ca7cc5e9fee
+
+#update 30/12/2026
+liftoff.ai, 668e10bf514c00001146dff1, DIRECT, c107d686becd2d77
